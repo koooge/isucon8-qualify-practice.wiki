@@ -4,10 +4,11 @@ systemdで起動したプロセスのログ
 
 ```
 $ sudo journalctl -u nginx
-``
+```
 
 SELinux off
 ```
 $ getenforce
-$ sudo setenforce 0
+$ sudo vi /etc/selinux/cnfig
+SELINUX=disabled
 ```
